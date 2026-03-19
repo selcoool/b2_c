@@ -1,0 +1,25 @@
+Bước 1: Mở file c_cpp_properties.json
+
+Ctrl+Shift+P → gõ C/C++: Edit Configurations (JSON) → chọn workspace.
+
+Thêm "C:/vcpkg/installed/x64-windows/include/opencv4" vào includePath.
+
+Ví dụ:
+
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/vcpkg/installed/x64-windows/include/opencv4"
+            ],
+            "defines": [],
+            "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/19.35.32215/bin/Hostx64/x64/cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}
